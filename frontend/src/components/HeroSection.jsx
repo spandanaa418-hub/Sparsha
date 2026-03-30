@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { WhatsappLogo, EnvelopeSimple } from "@phosphor-icons/react";
 
 const WHATSAPP_NUMBER = "919535617543";
-const PROFILE_IMAGE = "https://images.pexels.com/photos/4797690/pexels-photo-4797690.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940";
+const PROFILE_IMAGE = "https://customer-assets.emergentagent.com/job_spandana-portfolio-1/artifacts/y508hbym_Sachin%20Photo.png";
 
 export default function HeroSection() {
   return (
