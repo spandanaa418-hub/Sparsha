@@ -132,7 +132,7 @@ export default function SportsSection() {
                 MSc in Yoga Therapy
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                Completed MSc in Yoga Therapy from S-VYASA (Swami Vivekananda Yoga Anusandhana Samsthana). A deep dive into the science and therapy of yoga practices.
+                For those looking to accomplish MSc in Yoga Therapy, here are the detailed semester-wise curriculum from S-VYASA (Swami Vivekananda Yoga Anusandhana Samsthana).
               </p>
 
               {/* Curriculum Accordion */}
