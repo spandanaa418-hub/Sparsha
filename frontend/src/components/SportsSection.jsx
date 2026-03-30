@@ -132,7 +132,13 @@ export default function SportsSection() {
                 MSc in Yoga Therapy
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                For those looking to accomplish MSc in Yoga Therapy, here are the detailed semester-wise curriculum from S-VYASA (Swami Vivekananda Yoga Anusandhana Samsthana).
+                For those looking to accomplish MSc in Yoga Therapy, here are the detailed semester-wise curriculum from{" "}
+                <button
+                  onClick={() => window.open("https://www.svyasa.edu.in/master-of-science-in-yoga-therapy.php", "_blank", "noopener,noreferrer")}
+                  className="text-primary hover:underline cursor-pointer"
+                >
+                  S-VYASA (Swami Vivekananda Yoga Anusandhana Samsthana)
+                </button>.
               </p>
 
               {/* Curriculum Accordion */}
