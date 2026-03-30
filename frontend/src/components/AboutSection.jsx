@@ -27,7 +27,7 @@ export default function AboutSection() {
               From prompt-engineering test case generators to building chatbots and workflow automations, I bridge the gap between traditional data engineering and modern AI tooling.
             </p>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-              Outside work, I'm an MSc in Yoga Therapy graduate, a chess competitor, and a lifelong learner exploring the edges of generative AI.
+              Outside work, I'm a very good cricketer, a chess competitor, and a lifelong learner exploring the edges of generative AI.
             </p>
 
             {/* Quick facts */}
