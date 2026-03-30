@@ -98,7 +98,7 @@ export default function HeroSection() {
               {/* Floating card */}
               <div className="absolute -bottom-6 -left-6 bg-surface border border-border p-4 shadow-lg">
                 <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground">Sachin Rao K</p>
-                <p className="text-sm font-semibold text-foreground mt-1">B.E in Information Science</p>
+                <p className="text-sm font-semibold text-foreground mt-1">Team Lead</p>
                 <p className="text-xs text-primary mt-1">Wipro Limited</p>
               </div>
             </div>
