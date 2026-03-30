@@ -57,7 +57,7 @@ const aiTopics = [
   {
     title: "Workflow Automation",
     description: "Automated email workflows with Make for intelligent send/response handling.",
-    link: "https://www.make.com/",
+    link: "https://eu1.make.com/public/shared-scenario/FRtBy8PsULS/integration-gmail",
     icon: Terminal,
     tags: ["Make", "Email"],
   },
