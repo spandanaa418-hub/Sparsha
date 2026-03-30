@@ -36,7 +36,7 @@ const aiTopics = [
   {
     title: "ETL Workflow Automation",
     description: "Created ETL workflows using AI-powered tools including Lovable AI. Automated data pipeline testing and validation.",
-    link: "https://learn.microsoft.com/en-us/azure/data-factory/",
+    link: "https://active-policy-insight.lovable.app",
     icon: ChartLineUp,
     tags: ["ETL", "Azure ADF", "Automation"],
   },
@@ -50,7 +50,7 @@ const aiTopics = [
   {
     title: "Chatbot Development",
     description: "Built Pharma Inventory Chatbot using n8n workflow automation. Integrated natural language processing for inventory queries.",
-    link: "https://n8n.io/",
+    link: "https://sparsha.app.n8n.cloud/webhook/c036c103-66e4-4754-8ffb-068d030fd57a/chat",
     icon: Brain,
     tags: ["n8n", "NLP", "Chatbot"],
   },
