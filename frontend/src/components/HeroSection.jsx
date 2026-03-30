@@ -21,7 +21,7 @@ export default function HeroSection() {
               </p>
               <h1 data-testid="hero-title" className="text-5xl md:text-6xl lg:text-7xl tracking-tighter font-black text-foreground leading-[0.95]">
                 Welcome to<br />
-                <span className="text-primary">Spandana</span><br />
+                <span className="text-primary">Sachin</span><br />
                 Dashboard
               </h1>
             </motion.div>

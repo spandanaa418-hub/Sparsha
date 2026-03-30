@@ -156,7 +156,7 @@ export default function ContactSection() {
         {/* Footer */}
         <div className="mt-24 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs font-mono text-muted-foreground">
-            Sachin Rao K &middot; Spandana Dashboard
+            Sachin Rao K &middot; Sachin Dashboard
           </p>
           <p className="text-xs text-muted-foreground">
             Bangalore, India &middot; B.E in Information Science, KVGCE Sullia (VTU 2011)
