@@ -89,7 +89,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <div className="relative aspect-[3/4] max-w-md mx-auto">
+            <div className="relative aspect-[3/4] max-w-sm mx-auto">
               <img
                 src={PROFILE_IMAGE}
                 alt="Sachin Rao K"
