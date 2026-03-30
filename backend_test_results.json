@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-03-30T08:17:44.456783",
+  "total_tests": 7,
+  "passed_tests": 6,
+  "success_rate": "85.7%",
+  "test_details": [
+    {
+      "test": "Root API Endpoint",
+      "status": "PASSED",
+      "details": "Status: 200, Response: {'message': 'Spandana Dashboard API'}"
+    },
+    {
+      "test": "Contact Form Submission",
+      "status": "PASSED",
+      "details": "Status: 200, Response: {'status': 'partial', 'message': 'Message saved but email delivery failed.'}"
+    },
+    {
+      "test": "Resume URL Endpoint",
+      "status": "PASSED",
+      "details": "Status: 200, URL: https://customer-assets.emergentagent.com/job_spandana-portfolio-1/artifacts/amw6riwr_Sachin_Rao%20K_ETL_resume.pdf (URL accessible)"
+    },
+    {
+      "test": "Gallery Endpoint",
+      "status": "PASSED",
+      "details": "Status: 200, Items count: 0, Filtered items: 0"
+    },
+    {
+      "test": "File Upload Endpoint",
+      "status": "PASSED",
+      "details": "Status: 200, Upload ID: 6698359a-846d-48a4-879d-b0645415f4ea"
+    },
+    {
+      "test": "File Serving Endpoint",
+      "status": "FAILED",
+      "details": "No storage_path found in gallery item"
+    },
+    {
+      "test": "Delete Gallery Item",
+      "status": "PASSED",
+      "details": "Status: 200, Response: {'status': 'deleted'}"
+    }
+  ]
+}

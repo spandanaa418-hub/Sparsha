@@ -2,7 +2,10 @@ import "@/App.css";
 import { ThemeProvider } from "./components/ThemeProvider";
 import Navigation from "./components/Navigation";
 import HeroSection from "./components/HeroSection";
-import ProfessionalSection from "./components/ProfessionalSection";
+import AboutSection from "./components/AboutSection";
+import ExperienceSection from "./components/ExperienceSection";
+import SkillsSection from "./components/SkillsSection";
+import ProjectsSection from "./components/ProjectsSection";
 import PersonalSection from "./components/PersonalSection";
 import AILearningSection from "./components/AILearningSection";
 import SportsSection from "./components/SportsSection";
@@ -15,9 +18,12 @@ function App() {
         <Navigation />
         <main>
           <HeroSection />
-          <ProfessionalSection />
-          <PersonalSection />
+          <AboutSection />
+          <ExperienceSection />
+          <SkillsSection />
+          <ProjectsSection />
           <AILearningSection />
+          <PersonalSection />
           <SportsSection />
           <ContactSection />
         </main>
