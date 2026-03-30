@@ -141,24 +141,6 @@ export default function AILearningSection() {
             <p className="text-sm text-muted-foreground">No topics match your search.</p>
           </div>
         )}
-
-        {/* WhatsApp CTA */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-12 border border-border p-8 text-center bg-surface"
-        >
-          <p className="text-lg font-bold text-foreground mb-2">Interested in learning more?</p>
-          <p className="text-sm text-muted-foreground mb-5">Let's connect and discuss AI, data engineering, and more.</p>
-          <button
-            onClick={() => window.open(`https://wa.me/${WHATSAPP_NUMBER}`, '_blank', 'noopener,noreferrer')}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#25D366] text-white text-sm font-semibold hover:bg-[#20BD5A] transition-colors cursor-pointer"
-          >
-            <WhatsappLogo size={18} weight="fill" />
-            Connect on WhatsApp
-          </button>
-        </motion.div>
       </div>
     </section>
   );
